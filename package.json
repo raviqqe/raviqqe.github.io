@@ -6,7 +6,7 @@
     "build": "node --run build:icon && astro check && astro build",
     "build:icon": "node src/scripts/build-icon.ts",
     "dev": "astro dev",
-    "lint": "biome ci",
+    "lint": "biome ci --error-on-warnings",
     "preview": "astro preview"
   },
   "dependencies": {
