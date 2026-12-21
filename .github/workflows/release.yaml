@@ -10,7 +10,7 @@ concurrency:
   group: release-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  build:
+  release_build:
     permissions:
       contents: read
       pages: read
@@ -24,7 +24,7 @@ jobs:
         with:
           path: dist
   pages:
-    needs: build
+    needs: release_build
     if: github.ref == 'refs/heads/main'
     permissions:
       id-token: write
@@ -43,7 +43,7 @@ jobs:
       - uses: raviqqe/muffy@v0.5.12
   release:
     needs:
-      - build
+      - release_build
       - pages
       - release_test
     if: always()
