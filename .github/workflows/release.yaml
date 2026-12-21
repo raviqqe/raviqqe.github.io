@@ -35,7 +35,7 @@ jobs:
       url: https://raviqqe.com
     steps:
       - uses: actions/deploy-pages@v5.0.1
-  test:
+  release_test:
     needs: pages
     runs-on: ubuntu-latest
     steps:
@@ -45,7 +45,7 @@ jobs:
     needs:
       - build
       - pages
-      - test
+      - release_test
     if: always()
     runs-on: ubuntu-latest
     steps:

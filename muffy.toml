@@ -24,11 +24,10 @@ recurse = true
 max_age = "5m"
 stale_while_revalidate = "5m"
 
-[sites.main.validation]
-svg = {}
-
 [sites.main.validation.html]
 ignored_attributes = ["data-.*"]
+
+[sites.main.validation.svg]
 
 [sites.projects]
 extend = "default"
