@@ -44,5 +44,10 @@ ignore = true
 
 [sites.forbidden]
 extend = "default"
-roots = ["https://englia.app/"]
+roots = [
+  "https://armoredcore.fandom.com/",
+  "https://dragonquest.fandom.com/",
+  "https://englia.app/",
+  "https://zsh.sourceforge.io/",
+]
 statuses = [200, 403]
