@@ -35,10 +35,17 @@ jobs:
       url: https://raviqqe.com
     steps:
       - uses: actions/deploy-pages@v5.0.1
+  test:
+    needs: pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: raviqqe/muffy@v0.5.12
   release:
     needs:
       - build
       - pages
+      - test
     if: always()
     runs-on: ubuntu-latest
     steps:
