@@ -11,6 +11,7 @@ workflows:
         - 'actions/setup-node@v6.3.0'
         - 'actions/upload-pages-artifact@v5.0.1'
         - 'pnpm/action-setup@v5.0.0'
+        - 'raviqqe/muffy@v0.5.12'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v6.3.0'

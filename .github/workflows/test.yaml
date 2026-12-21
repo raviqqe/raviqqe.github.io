@@ -10,7 +10,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: $/.github/actions/setup
-      - run: node --run build
+      - run: node --run build -- --site http://localhost:4321
+      - run: node --run preview &
+      - uses: raviqqe/muffy@v0.5.12
+        with:
+          config: muffy.local.toml
   lint:
     runs-on: ubuntu-latest
     steps:
@@ -22,6 +26,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - uses: raviqqe/muffy@v0.5.12
+        with:
+          config: muffy.markdown.toml
   spell_check:
     runs-on: ubuntu-latest
     steps:

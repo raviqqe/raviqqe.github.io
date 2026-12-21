@@ -17,5 +17,36 @@ statuses = [408, 500, 502, 503, 504]
 
 [sites.main]
 extend = "default"
-roots = ["README.md"]
+roots = ["https://raviqqe.com/"]
 recurse = true
+
+[sites.main.cache]
+max_age = "0s"
+stale_while_revalidate = "0s"
+
+[sites.main.validation.html]
+ignored_attributes = ["data-.*"]
+
+[sites.main.validation.svg]
+
+[sites.projects]
+extend = "default"
+roots = [
+  "https://raviqqe.com/doc",
+  "https://raviqqe.com/monza-editor",
+  "https://raviqqe.com/muffet",
+  "https://raviqqe.com/muffy",
+  "https://raviqqe.com/picolight",
+  "https://raviqqe.com/stak",
+]
+ignore = true
+
+[sites.forbidden]
+extend = "default"
+roots = [
+  "https://armoredcore.fandom.com/",
+  "https://dragonquest.fandom.com/",
+  "https://englia.app/",
+  "https://zsh.sourceforge.io/",
+]
+statuses = [200, 403]

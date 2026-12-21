@@ -1,0 +1,8 @@
+extend = "muffy.toml"
+
+[sites.main]
+roots = ["http://localhost:4321/"]
+schemes = ["http"]
+
+[sites.projects]
+ignore = false
