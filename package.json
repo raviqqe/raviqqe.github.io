@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "build": "node --run build:icon && astro check && astro build",
+    "build": "node --run build:icon && tsc --noEmit --runExternalCode && astro build",
     "build:icon": "node src/scripts/build-icon.ts",
     "dev": "astro dev",
     "lint": "biome ci --error-on-warnings",
@@ -17,11 +17,11 @@
     "astro": "^7.5.2"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.12",
+    "@astrojs/ts-content-mapper": "^0.2.1",
     "@biomejs/biome": "^2.6.11",
     "@raviqqe/biome-config": "^2.0.29",
     "@resvg/resvg-js": "^2.6.2",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": "^26.15.1"
