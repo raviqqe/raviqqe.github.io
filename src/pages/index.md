@@ -68,7 +68,7 @@ It is a software engineer.
 
   Pomodoro timer with performance tracking
 
-- [Englia](https://englia.app/)
+- [Englia](https://englia.app/) ([GitHub](https://github.com/raviqqe/englia))
 
   The AI-powered snappy English dictionary
 
