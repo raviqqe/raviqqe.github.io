@@ -40,7 +40,9 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
     ></script>
   </head>
   <body>
-    <slot />
+    <main>
+      <slot />
+    </main>
   </body>
 </html>
 <style is:global>
