@@ -5,7 +5,7 @@ import { defineConfig } from "astro/config";
 
 export default defineConfig({
   image: {
-    domains: ["img.shields.io"],
+    remotePatterns: [{ protocol: "https" }],
   },
   integrations: [mdx(), prefetch({ intentSelector: ["a"] }), sitemap()],
   site: "https://raviqqe.com",
