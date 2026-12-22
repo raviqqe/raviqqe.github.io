@@ -39,7 +39,7 @@ roots = [
   "https://raviqqe.com/picolight",
   "https://raviqqe.com/stak",
 ]
-ignore = true
+recurse = false
 
 [sites.forbidden]
 extend = "default"

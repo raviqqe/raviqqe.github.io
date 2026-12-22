@@ -12,7 +12,7 @@ jobs:
       - uses: $/.github/actions/setup
       - run: node --run build -- --site http://localhost:4321
       - run: node --run preview &
-      - uses: raviqqe/muffy@v0.5.12
+      - uses: raviqqe/muffy@v0.5.15
         with:
           config: muffy.local.toml
   lint:
@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: raviqqe/muffy@v0.5.12
+      - uses: raviqqe/muffy@v0.5.15
         with:
           config: muffy.markdown.toml
   spell_check:
