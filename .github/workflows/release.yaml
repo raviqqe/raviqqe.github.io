@@ -30,9 +30,6 @@ jobs:
       id-token: write
       pages: write
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: https://raviqqe.com
     steps:
       - uses: actions/deploy-pages@v5.0.1
   release_test:
